@@ -1,0 +1,10 @@
+
+print() -  imprimir - mostrar algo na tela
+imput - inputar - pede para o usuario colocar alguma informacao
+
+int - inteiro - numeros decimais  ( sem virgula )
+float - flutuante - numero com virgula - 1.5
+bool - booleano - true or false 
+str - srting - palavras, nomes - sempre ENTRE ASPAS ""
+
++ - adicao 
